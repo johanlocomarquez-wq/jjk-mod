@@ -1,0 +1,13 @@
+NPC Fushiguro sells cursed techniques, transforming into Meguna when paired with a Sukuna Finger and Mahoraga.
+
+NPC Nobara sells weapons and hammers.
+
+NPC Yuji sells curse energy items, transforming into Sukuna when paired with a Sukuna Finger.
+
+NPC Todo sells strength buffs.
+
+NPC Gojo sells rare and powerful items.
+
+NPC Higuruma sells special gear.
+
+All NPCs spawn in the caverns layer.
